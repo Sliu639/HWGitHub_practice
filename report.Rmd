@@ -48,3 +48,7 @@ hist(random_numbers2)
 #| fig.cap = "Third set of random numbers"
 hist(random_numbers3)
 ```
+
+## Binomial section
+
+This section was added on the **binomial** branch by Langning Chen
